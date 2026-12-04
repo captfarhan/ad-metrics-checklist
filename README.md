@@ -14,4 +14,4 @@ Versi lengkap + cerita di baliknya: **[Iklan Lu Gak Kalah. Lu Cuma Gak Bisa Baca
 - Mau versi sendiri? Klik **Fork**, lalu ganti angka aturannya sesuai akun lu.
 
 ---
-Dibuat oleh [captFarhan](https://github.com/captfarhan) · [Substack](https://callmecaptainfarhan.substack.com) · IG [@captfarhan](https://instagram.com/captfarhan)
+Dibuat oleh [captFarhan](https://github.com/captfarhan) · [Substack](https://callmecaptainfarhan.substack.com) · IG [@captfarhan_](https://instagram.com/captfarhan_)
